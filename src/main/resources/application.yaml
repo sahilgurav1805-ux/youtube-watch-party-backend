@@ -6,4 +6,4 @@ spring:
     uri: ${MONGODB_URI:mongodb://localhost:27017/watchparty}
 
 server:
-  port: 8080
+  port: ${PORT:8080}
