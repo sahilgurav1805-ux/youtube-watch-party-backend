@@ -9,7 +9,10 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/rooms")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {
+        "http://localhost:5173",
+        "https://youtube-watch-party-ecru.vercel.app"
+})
 public class ChatHistoryController {
 
     private final ChatMessageRepository chatMessageRepository;
