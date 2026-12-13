@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: watchparty
+
+  mongodb:
+    uri: ${MONGODB_URI:mongodb://localhost:27017/watchparty}
+
+server:
+  port: 8080
